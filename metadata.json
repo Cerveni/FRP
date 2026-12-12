@@ -1,0 +1,6 @@
+{
+  "name": "Recovery Toolkit",
+  "description": "Rootless Android device diagnostics, USB/OTG inspection, connectivity status, and authorized FRP recovery resources.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

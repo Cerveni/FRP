@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Recovery Toolkit</string>
+    <string name="brand_kicker">ANDROID RECOVERY</string>
+    <string name="brand_title">TOOLKIT</string>
+    <string name="brand_subtitle">Rootless diagnostics • authorized recovery</string>
+    <string name="tab_diagnostics">Diagnostics</string>
+    <string name="tab_usb_otg">USB / OTG</string>
+    <string name="tab_connectivity">Wireless</string>
+    <string name="tab_recovery">Recovery</string>
+    <string name="action_refresh">Refresh diagnostics</string>
+    <string name="action_start_sensor_stream">Start live sensor stream</string>
+    <string name="action_stop_sensor_stream">Stop live sensor stream</string>
+    <string name="action_rescan_usb">Rescan USB bus</string>
+    <string name="action_open_usb_inspector">Open USB &amp; OTG inspector</string>
+    <string name="action_request_usb_permission">Request USB permission</string>
+    <string name="action_probe_usb_descriptors">Inspect live descriptors</string>
+    <string name="action_share_report">Share diagnostic summary</string>
+    <string name="action_copy_report">Copy summary</string>
+    <string name="action_usb_settings">Open USB &amp; connected devices</string>
+    <string name="action_dev_options">Open Developer options</string>
+    <string name="action_wifi_settings">Open Wi-Fi settings</string>
+    <string name="action_bluetooth_settings">Open Bluetooth settings</string>
+    <string name="action_grant_bluetooth">Grant Bluetooth permission</string>
+    <string name="action_google_recovery">Google Account Recovery</string>
+    <string name="action_android_help">Google Android Device Help</string>
+    <string name="action_samsung_support">Samsung Official Support</string>
+    <string name="privacy_notice">Privacy: diagnostics are processed locally on this device. No passwords, account tokens, or Wi-Fi keys are collected.</string>
+    <string name="diagnostics_refreshed">Diagnostics refreshed</string>
+    <string name="report_copied">Diagnostic summary copied to clipboard</string>
+    <string name="share_chooser_title">Share diagnostic report</string>
+</resources>
